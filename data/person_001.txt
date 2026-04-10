@@ -1,0 +1,10 @@
+Name: Alice Johnson
+Age: 34
+Gender: Female
+Email: alice.johnson@example.com
+Phone: +1-555-234-5678
+Address: 142 Maple Street, Austin, TX 78701
+Occupation: Software Engineer
+Company: TechCorp Solutions
+Date of Birth: 1991-07-15
+Nationality: American

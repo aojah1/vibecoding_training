@@ -1,0 +1,10 @@
+Name: James O'Brien
+Age: 52
+Gender: Male
+Email: james.obrien@example.com
+Phone: +1-555-443-7788
+Address: 19 Birchwood Lane, Boston, MA 02101
+Occupation: Financial Advisor
+Company: Summit Wealth Management
+Date of Birth: 1973-05-30
+Nationality: American

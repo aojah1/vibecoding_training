@@ -1,0 +1,10 @@
+Name: Marcus Rivera
+Age: 28
+Gender: Male
+Email: marcus.rivera@example.com
+Phone: +1-555-876-4321
+Address: 87 Oak Avenue, Chicago, IL 60601
+Occupation: Data Analyst
+Company: Insight Analytics Group
+Date of Birth: 1997-03-22
+Nationality: American

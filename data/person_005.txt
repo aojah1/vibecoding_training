@@ -1,0 +1,10 @@
+Name: Sofia Chen
+Age: 26
+Gender: Female
+Email: sofia.chen@example.com
+Phone: +1-555-667-2211
+Address: 58 Pine Blvd, San Francisco, CA 94105
+Occupation: UX Designer
+Company: Pixel & Form Studio
+Date of Birth: 1999-09-14
+Nationality: Chinese-American

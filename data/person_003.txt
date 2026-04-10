@@ -1,0 +1,10 @@
+Name: Priya Nair
+Age: 41
+Gender: Female
+Email: priya.nair@example.com
+Phone: +1-555-112-9900
+Address: 305 Elm Drive, Seattle, WA 98101
+Occupation: Product Manager
+Company: Horizon Digital
+Date of Birth: 1984-11-08
+Nationality: Indian-American
